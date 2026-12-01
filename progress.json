@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T18:56:39.208Z",
+  "generated_at": "2026-12-01T19:29:08.059Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -399,6 +399,17 @@
       "path": "math/0114-bagging-variance-reduction-and-random-forests",
       "first_solved_at": "2026-12-01T18:56:34.560Z",
       "last_pushed_at": "2026-12-01T18:56:34.560Z"
+    },
+    "math:495": {
+      "kind": "math",
+      "id": "495",
+      "title": "Why Majority Votes Win: The Binomial Tail of Independent Classifiers",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/495",
+      "path": "math/0495-why-majority-votes-win-the-binomial-tail-of-independent-classifiers",
+      "first_solved_at": "2026-12-01T19:29:07.268Z",
+      "last_pushed_at": "2026-12-01T19:29:07.268Z"
     }
   }
 }

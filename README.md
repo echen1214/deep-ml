@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**31** solved · 27 problems · 0 labs · 2 math · 2 intuition
+**32** solved · 27 problems · 0 labs · 3 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -45,6 +45,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Bootstrap Resampling: $(1-1/n)^n$ and Out-of-Bag Points](https://www.deep-ml.com/math-problems/82) | easy | 2026-12-01 | [solution](math/0082-bootstrap-resampling-1-1-n-n-and-out-of-bag-points) |
+| [Why Majority Votes Win: The Binomial Tail of Independent Classifiers](https://www.deep-ml.com/math-problems/495) | medium | 2026-12-01 | [solution](math/0495-why-majority-votes-win-the-binomial-tail-of-independent-classifiers) |
 | [Bagging, Variance Reduction and Random Forests](https://www.deep-ml.com/math-problems/114) | hard | 2026-12-01 | [solution](math/0114-bagging-variance-reduction-and-random-forests) |
 
 ## Intuition
