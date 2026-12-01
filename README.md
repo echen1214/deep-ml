@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**29** solved · 27 problems · 0 labs · 1 math · 1 intuition
+**30** solved · 27 problems · 0 labs · 1 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -51,6 +51,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Ask 25 bad judges](https://www.deep-ml.com/intuition/ask-a-hundred-judges) | easy | 2026-12-01 | [solution](intuition/ask-a-hundred-judges-ask-25-bad-judges) |
+| [Fix the last one’s mistakes](https://www.deep-ml.com/intuition/fix-the-last-ones-mistakes) | easy | 2026-12-01 | [solution](intuition/fix-the-last-ones-mistakes-fix-the-last-one-s-mistakes) |
 
 ---
 
