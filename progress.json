@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T18:41:19.867Z",
+  "generated_at": "2026-12-01T18:56:39.208Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -388,6 +388,17 @@
       "last_pushed_at": "2026-12-01T18:41:19.216Z",
       "language": "python",
       "lines": 7
+    },
+    "math:114": {
+      "kind": "math",
+      "id": "114",
+      "title": "Bagging, Variance Reduction and Random Forests",
+      "difficulty": "hard",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/114",
+      "path": "math/0114-bagging-variance-reduction-and-random-forests",
+      "first_solved_at": "2026-12-01T18:56:34.560Z",
+      "last_pushed_at": "2026-12-01T18:56:34.560Z"
     }
   }
 }
